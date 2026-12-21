@@ -1,0 +1,12 @@
+node_modules
+dist
+coverage
+*.tsbuildinfo
+contracts/target
+contracts/.snfoundry_cache
+.env
+.env.*
+!.env.example
+.DS_Store
+deployments/*.local.json
+contracts/snfoundry_trace

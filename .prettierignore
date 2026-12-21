@@ -1,0 +1,9 @@
+dist
+node_modules
+contracts
+pnpm-lock.yaml
+coverage
+*.md
+**/test/vectors.json
+apps/web/public/deployment.json
+**/src/abi/*.ts

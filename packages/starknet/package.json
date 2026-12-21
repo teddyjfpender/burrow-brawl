@@ -1,0 +1,37 @@
+{
+  "name": "@burrow-brawl/starknet",
+  "version": "0.1.0",
+  "description": "Typed Starknet client for the Burrow Brawl contracts: EGS game token, solo/duel play, Arena (P2E) and Wager (P2P).",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run test/unit",
+    "test:e2e": "E2E=1 vitest run test/e2e",
+    "abi": "tsx scripts/sync-abi.ts",
+    "deploy": "tsx scripts/deploy.ts"
+  },
+  "dependencies": {
+    "@burrow-brawl/engine": "workspace:*"
+  },
+  "peerDependencies": {
+    "starknet": "^11.14.0"
+  },
+  "devDependencies": {
+    "starknet": "^11.14.2"
+  }
+}

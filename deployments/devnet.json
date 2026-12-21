@@ -1,0 +1,12 @@
+{
+  "network": "devnet",
+  "chainId": "0x534e5f5345504f4c4941",
+  "rpcUrl": "http://127.0.0.1:5050/rpc",
+  "game": "0x643c0523880583a85d518532ab92b185dfc3464cb0d89fe13fb1df07f672130",
+  "arena": "0x55faaf1e371f6e83fdd9024a78e373f3a8c432b3049aa72f13e35b048dc2f22",
+  "wager": "0xf86fd14ee25d034afe79e40fee22ecc6ecbdba5c6f5c76251a76fde1ae4f44",
+  "entryToken": "0x495cf226c0b0d5c84afdc7a554475f68c22733c94ffd10b0d7d25ae3da22f96",
+  "entryTokenSymbol": "tUSD",
+  "rewardToken": "0xbd5ff17bf0bb2086674bacc1038b5d3806dd4aa6b34c79cb788e88949c3dea",
+  "engineClassHash": "0x76d2e14cb4c8af94d79e432a6dc235a63ca89ce500a7c13399661ac49b02495"
+}

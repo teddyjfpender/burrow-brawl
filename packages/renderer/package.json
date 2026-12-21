@@ -1,0 +1,26 @@
+{
+  "name": "@burrow-brawl/renderer",
+  "version": "0.1.0",
+  "description": "Canvas2D renderer, HUD and synthesized audio for Burrow Brawl.",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@burrow-brawl/engine": "workspace:*"
+  }
+}

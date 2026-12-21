@@ -1,0 +1,33 @@
+[package]
+name = "burrow_brawl"
+version = "0.1.0"
+edition = "2024_07"
+cairo-version = ">=2.20.0"
+
+[dependencies]
+starknet = ">=2.20.0"
+game_components_embeddable_game_standard = { git = "https://github.com/Provable-Games/game-components", rev = "91dc1509db164e81fc71b629b6446c3b018476b7" }
+game_components_metagame = { git = "https://github.com/Provable-Games/game-components", rev = "91dc1509db164e81fc71b629b6446c3b018476b7" }
+game_components_interfaces = { git = "https://github.com/Provable-Games/game-components", rev = "91dc1509db164e81fc71b629b6446c3b018476b7" }
+openzeppelin_token = "=4.0.1"
+openzeppelin_introspection = "=4.0.1"
+openzeppelin_access = "=4.0.1"
+openzeppelin_interfaces = "=2.2.0"
+
+[dev-dependencies]
+snforge_std = "=0.63.0"
+assert_macros = "2.22.0"
+
+[[target.starknet-contract]]
+sierra = true
+casm = true
+
+[scripts]
+test = "snforge test --max-n-steps 4000000000"
+
+[tool.scarb]
+allow-prebuilt-plugins = ["snforge_std"]
+
+[tool.fmt]
+sort-module-level-items = true
+max-line-length = 100
